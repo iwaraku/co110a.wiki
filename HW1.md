@@ -1,12 +1,15 @@
 # Not
 
-**123**
+/**
+ * Not gate:
+ * out = not in
+ */
 
-_123123_
+CHIP Not {
+    IN in;
+    OUT out;
 
-`21
-
-
-
-
-3`
+    PARTS:
+    // Put your code here:
+    Nand(a=in, b=in, out=out);
+}
