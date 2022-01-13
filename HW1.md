@@ -1,5 +1,5 @@
 # Not
-
+```
 /**
  * Not gate:
  * out = not in
@@ -12,4 +12,4 @@ CHIP Not {
     PARTS:
     // Put your code here:
     Nand(a=in, b=in, out=out);
-}
+}```
